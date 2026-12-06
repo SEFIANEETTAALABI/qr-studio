@@ -1,0 +1,38 @@
+### Health
+GET http://localhost:8080/api/qr/health
+
+### URL
+POST http://localhost:8080/api/qr/generate
+Content-Type: application/json
+
+{"type":"URL","content":"https://www.google.com","size":400,"foregroundColor":"#000000","backgroundColor":"#FFFFFF","errorCorrection":"H","margin":2}
+
+### EMAIL
+POST http://localhost:8080/api/qr/generate
+Content-Type: application/json
+
+{"type":"EMAIL","email":"contact@example.com","subject":"Bonjour","message":"Message de test"}
+
+### PHONE
+POST http://localhost:8080/api/qr/generate
+Content-Type: application/json
+
+{"type":"PHONE","content":"+212 600 000 000"}
+
+### WIFI
+POST http://localhost:8080/api/qr/generate
+Content-Type: application/json
+
+{"type":"WIFI","ssid":"MonWifi","password":"motdepasse123","security":"WPA"}
+
+###TEXT 
+POST http://localhost:8080/api/qr/generate
+Content-Type: application/json
+
+{"type":"TEXT","content":"Bonjour tout le monde !"}
+
+### Erreur attendue (400) : URL invalide
+POST http://localhost:8080/api/qr/generate
+Content-Type: application/json
+
+{"type":"URL","content":"pas une url"}
