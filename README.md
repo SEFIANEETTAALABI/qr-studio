@@ -137,11 +137,5 @@ Please follow the existing code style and write unit tests for new functionality
 ## License
 This project is licensed under the MIT License – see the `LICENSE` file for details.
 
----
-
-## Contact
-Maintainer: **Sefi Anetta Alabi**
 
 ---
-
-*Generated with Claude Code*
